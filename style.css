@@ -62,3 +62,9 @@ nav ul li a {
 nav ul li a:hover{
     color: var(--color-acento);
 }
+
+.title{
+    text-align: center;
+    margin: 40px 0;
+    color: var(--color-primario);
+}
